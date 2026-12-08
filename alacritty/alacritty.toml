@@ -1,0 +1,13 @@
+[terminal]
+shell = { program = "/usr/bin/zsh", args = ["-c", "tmux new-session -A -s term"] }
+
+[window]
+opacity = 1.0
+dynamic_title=false
+
+[font]
+size = 16
+
+[scrolling]
+history = 10000
+multiplier = 10
