@@ -1,5 +1,3 @@
-rm -rf ~/.shell_startup
-
 rm -f ~/.oh-my-zsh
 rm -f ~/.zshenv
 rm -f ~/.zshrc
