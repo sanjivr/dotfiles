@@ -4,11 +4,7 @@ mkdir -p                        ~/.shell_startup
 ln -sf `pwd`/shell/aliases      ~/.shell_startup/aliases
 ln -sf `pwd`/shell/shell        ~/.shell_startup/shell
 ln -sf `pwd`/shell/environment  ~/.shell_startup/environment
-ln -sf `pwd`/shell/eyecandy     ~/.shell_startup/eyecandy
 ln -sf `pwd`/shell/inputrc      ~/.inputrc
-
-ln -sf `pwd`/shell/bash_profile ~/.bash_profile
-ln -sf `pwd`/shell/bashrc       ~/.bashrc
 
 ln -sf `pwd`/oh-my-zsh          ~/.oh-my-zsh
 ln -sf `pwd`/shell/environment  ~/.zshenv
