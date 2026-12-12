@@ -125,3 +125,8 @@ setopt hist_save_no_dups
 if (( $+commands[zoxide] )); then
     eval "$(zoxide init zsh)"
 fi
+
+#lesspipe
+if (( $+commands[lesspipe] )); then
+    eval "$(SHELL=/bin/sh lesspipe)"
+fi
