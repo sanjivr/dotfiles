@@ -2,7 +2,6 @@ os=$(uname | tr '[:upper:]' '[:lower:]')
 git submodule update --init
 mkdir -p                        ~/.shell_startup
 ln -sf `pwd`/shell/aliases      ~/.shell_startup/aliases
-ln -sf `pwd`/shell/environment  ~/.shell_startup/environment
 
 ln -sf `pwd`/oh-my-zsh          ~/.oh-my-zsh
 ln -sf `pwd`/shell/environment  ~/.zshenv
@@ -39,12 +38,11 @@ mkdir -p ~/.gnupg
 ln -sf `pwd`/gnupg/gpg.conf ~/.gnupg/
 ln -sf `pwd`/gnupg/gpg-agent-${os}.conf ~/.gnupg/gpg-agent.conf
 
-mkdir -p ~/.config/sway
-ln -sf `pwd`/sway/config ~/.config/sway/
-ln -sf `pwd`/i3status ~/.config/
+ln -sf `pwd`/sway               ~/.config/
+ln -sf `pwd`/i3status           ~/.config/
 
-ln -sf `pwd`/terminal-colors.d ~/.config/
-ln -sf `pwd`/alacritty ~/.config/
+ln -sf `pwd`/terminal-colors.d  ~/.config/
+ln -sf `pwd`/alacritty          ~/.config/
 
 echo "On a new host:"
 echo "> Change shell to zsh via either chsh or /etc/passwd"
