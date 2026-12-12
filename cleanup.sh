@@ -23,11 +23,6 @@ done
 rm -f ~/.ssh/rc
 rm -rf ~/.gnupg
 
-# Cleanup - No need for these scripts ever
-rm -f ~/.bash_aliases
-rm -f ~/.bash_profile
-rm -f ~/.bash_login
-
 rm -f ~/.gnupg/gpg.conf
 rm -f ~/.gnupg/gpg-agent.conf
 
