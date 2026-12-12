@@ -13,9 +13,6 @@
 [submodule "oh-my-zsh"]
 	path = oh-my-zsh
 	url = git@github.com:ohmyzsh/oh-my-zsh.git
-[submodule "solarized"]
-	path = solarized
-	url = git@github.com:altercation/solarized.git
 [submodule "vim/bundle/tabular"]
 	path = vim/bundle/tabular
 	url = git@github.com:godlygeek/tabular.git

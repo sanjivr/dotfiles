@@ -10,9 +10,7 @@ rm -f ~/.tmux.conf
 rm -f ~/.gitconfig
 rm -f ~/.gitignore_global
 
-rm -f ~/.solarized
 rm -f ~/.xsession
-rm -f ~/.Xresources
 
 rm -f ~/.vimrc
 rm -f ~/.vim

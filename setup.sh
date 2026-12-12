@@ -15,12 +15,6 @@ ln -sf `pwd`/gitconfig          ~/.gitconfig
 ln -sf `pwd`/gitignore_global   ~/.gitignore_global
 
 #ln -sf `pwd`/xsession          ~/.xsession
-ln -sf `pwd`/solarized          ~/.solarized
-ln -sf `pwd`/Xresources         ~/.Xresources
-if [ `which xrdb > /dev/null 2>&1` ]
-then
-    xrdb ~/.Xresources
-fi
 
 ln -sf `pwd`/vim                ~/.vim
 ln -sf ~/.vim/vimrc             ~/.vimrc
