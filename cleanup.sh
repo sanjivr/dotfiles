@@ -10,8 +10,6 @@ rm -f ~/.tmux.conf
 rm -f ~/.gitconfig
 rm -f ~/.gitignore_global
 
-rm -f ~/.xsession
-
 rm -f ~/.vimrc
 rm -f ~/.vim
 

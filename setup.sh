@@ -14,8 +14,6 @@ ln -sf ~/.tmux/tmux.conf        ~/.tmux.conf
 ln -sf `pwd`/gitconfig          ~/.gitconfig
 ln -sf `pwd`/gitignore_global   ~/.gitignore_global
 
-#ln -sf `pwd`/xsession          ~/.xsession
-
 ln -sf `pwd`/vim                ~/.vim
 ln -sf ~/.vim/vimrc             ~/.vimrc
 
