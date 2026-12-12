@@ -9,8 +9,7 @@ ln -sf `pwd`/shell/zshrc        ~/.zshrc
 ln -sf `pwd`/tmux               ~/.config/
 ln -sf `pwd`/git                ~/.config/
 
-ln -sf `pwd`/vim                ~/.vim
-ln -sf ~/.vim/vimrc             ~/.vimrc
+ln -sf `pwd`/vim                ~/.config/
 
 mkdir -p ~/bin
 for i in `ls bin`;

@@ -5,8 +5,7 @@ rm -f ~/.zshrc
 rm -f ~/.config/tmux
 rm -f ~/.config/git
 
-rm -f ~/.vimrc
-rm -f ~/.vim
+rm -f ~/.config/vim
 
 for i in `ls bin`;
 do

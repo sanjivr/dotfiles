@@ -1,5 +1,14 @@
-runtime bundle/vim-pathogen/autoload/pathogen.vim
-execute pathogen#infect()
+"runtime bundle/vim-pathogen/autoload/pathogen.vim
+"execute pathogen#infect()
+
+call plug#begin('~/.local/share/vim/plugged')
+
+Plug 'preservim/nerdtree'
+Plug 'vim-airline/vim-airline'
+Plug 'vim-airline/vim-airline-themes'
+Plug 'godlygeek/tabular'
+Plug 'altercation/vim-colors-solarized'
+call plug#end()
 
 syntax on
 syntax enable
@@ -33,8 +42,6 @@ set ff=unix
 "source ~/cscope_maps.vim
 "highlight Normal ctermfg=darkgrey  ctermbg=black
 
-source ~/.vim/python.vim
-
 au FileType ruby setl sw=2 sts=2
 
 augroup filetypedetect 
@@ -63,5 +70,5 @@ let g:solarized_termcolors=256
 colorscheme solarized
 
 "Disable Background Color Erase
-"Fpr Solarized inside tmux
+"For Solarized inside tmux
 set t_ut=
