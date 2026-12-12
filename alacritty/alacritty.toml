@@ -1,5 +1,10 @@
+[general]
+live_config_reload=true
+
 [terminal]
 shell = { program = "/usr/bin/zsh", args = ["-c", "tmux new-session -A -s term"] }
+# note: to create a new detached session from within tmux (or alacritty in this case) use
+# tmux new-session -s id -d
 
 [window]
 opacity = 1.0
