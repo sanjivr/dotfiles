@@ -1,5 +1,4 @@
 rm -rf ~/.shell_startup
-rm -f ~/.inputrc
 
 rm -f ~/.oh-my-zsh
 rm -f ~/.zshenv

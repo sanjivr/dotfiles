@@ -2,9 +2,7 @@ os=$(uname | tr '[:upper:]' '[:lower:]')
 git submodule update --init
 mkdir -p                        ~/.shell_startup
 ln -sf `pwd`/shell/aliases      ~/.shell_startup/aliases
-ln -sf `pwd`/shell/shell        ~/.shell_startup/shell
 ln -sf `pwd`/shell/environment  ~/.shell_startup/environment
-ln -sf `pwd`/shell/inputrc      ~/.inputrc
 
 ln -sf `pwd`/oh-my-zsh          ~/.oh-my-zsh
 ln -sf `pwd`/shell/environment  ~/.zshenv
