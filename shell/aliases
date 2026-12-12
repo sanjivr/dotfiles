@@ -3,45 +3,13 @@ alias c='clear'
 if [ `which vim > /dev/null 2>&1` ]
 then
     alias vi='vim'
-    alias svim='vim -O'
 fi
+alias mygit='cd ~/git/sanjivr'
+alias gb='git --no-pager branch'
 
 alias tmux='tmux -u'
 
-custom_var_os=`uname`
+alias ls='eza'
+alias l='eza -l --sort=modified'
+alias la='eza -la  --sort=modified'
 
-if [[ $__custom_var_os == "Linux" ]]
-then
-    LSCOLOROPT="--color"
-elif [[ $__custom_var_os == "FreeBSD" ]]
-then
-    LSCOLOROPT="-G"
-elif [[ $__custom_var_os == "Darwin" ]]
-then
-    LSCOLOROPT="-G"
-fi
-
-alias l='ls -ltr $LSCOLOROPT'
-alias ls='ls  $LSCOLOROPT'
-alias la='ls -ltra  $LSCOLOROPT'
-alias grep='grep $LSCOLOROPT'
-alias egrep='egrep $LSCOLOROPT'
-alias fgrep='fgrep $LSCOLOROPT'
-alias mygit='cd ~/git/sanjivr'
-alias tags='ctags --recurse -f ~/git/.tags ~/git/'
-alias gb='git --no-pager branch'
-
-if [ `which valgrind > /dev/null 2>&1` ]
-then
-    alias valgrind='valgrind --tool=memcheck --leak-check=yes  --show-reachable=yes'
-fi  
-
-if [ `which rlwrap > /dev/null 2>&1` ]
-then
-    alias sqlplus='rlwrap sqlplus'
-fi
-
-if [ `which kubectl > /dev/null 2>&1` ]
-then
-    alias k='kubectl'
-fi
