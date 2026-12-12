@@ -17,8 +17,6 @@ rm -f ~/.Xresources
 rm -f ~/.vimrc
 rm -f ~/.vim
 
-rm -f ~/.curlrc
-
 for i in `ls bin`;
 do
     rm ~/bin/$i

@@ -25,8 +25,6 @@ fi
 ln -sf `pwd`/vim                ~/.vim
 ln -sf ~/.vim/vimrc             ~/.vimrc
 
-ln -sf `pwd`/curlrc             ~/.curlrc
-
 mkdir -p ~/bin
 for i in `ls bin`;
 do
