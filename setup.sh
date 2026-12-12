@@ -8,8 +8,7 @@ ln -sf `pwd`/oh-my-zsh          ~/.oh-my-zsh
 ln -sf `pwd`/shell/environment  ~/.zshenv
 ln -sf `pwd`/shell/zshrc        ~/.zshrc
 
-ln -sf `pwd`/tmux               ~/.tmux
-ln -sf ~/.tmux/tmux.conf        ~/.tmux.conf
+ln -sf `pwd`/tmux               ~/.config/
 
 ln -sf `pwd`/gitconfig          ~/.gitconfig
 ln -sf `pwd`/gitignore_global   ~/.gitignore_global

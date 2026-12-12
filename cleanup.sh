@@ -4,8 +4,7 @@ rm -f ~/.oh-my-zsh
 rm -f ~/.zshenv
 rm -f ~/.zshrc
 
-rm -rf ~/.tmux
-rm -f ~/.tmux.conf
+rm -rf ~/.config/tmux
 
 rm -f ~/.gitconfig
 rm -f ~/.gitignore_global
