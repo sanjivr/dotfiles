@@ -1,43 +1,8 @@
 #Global
-export TERM="xterm-256color"
 if [ -d /sbin ]
 then
 	PATH=/sbin:$PATH
 fi
 PATH=$HOME/bin:$PATH
-
-#Global, but shell specific
-if [ -n "$BASH_VERSION" ]; then
-	export HISTFILESIZE=1000000000
-	export HISTSIZE=1000000
-	export HISTCONTROL=ignoredups:ignorespace
-	export PS1="[\u@<\h>:\W]"
-	if [ -f /sw/etc/bash_completion ]
-	then
-		export BASH_COMPLETION=/sw/etc/bash_completion
-	fi
-fi
-
-# Custom Section based on work, os
-
-__custom_var_os=`uname`
-
-#OS Specific
-if [[ $__custom_var_os == "Darwin" ]]
-then
-	PATH=$HOME/.jenv/bin:$PATH
-fi
-
-export WORK=false
-
-if [[ $__custom_var_os == "Linux" ]]
-then
-    export GOPATH=~/go
-    PATH=$PATH:$HOME/.cargo/bin
-fi
-if [[ -f /home/linuxbrew/.linuxbrew/bin/brew ]]
-then
-   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-fi
-PATH=$PATH:/usr/local/go/bin
+PATH=$PATH:$HOME/.cargo/bin
 export PATH
