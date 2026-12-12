@@ -31,8 +31,6 @@ do
     ln -sf `pwd`/bin/$i ~/bin/
 done
 
-ln -sf `pwd`/devops/docker      ~/.docker
-
 if [ -d ~/Dropbox/System/Unix/ssh ]
 then
     rm -rf ~/.ssh
