@@ -5,9 +5,7 @@ rm -f ~/.zshenv
 rm -f ~/.zshrc
 
 rm -rf ~/.config/tmux
-
-rm -f ~/.gitconfig
-rm -f ~/.gitignore_global
+rm -rf ~/.config/git
 
 rm -f ~/.vimrc
 rm -f ~/.vim

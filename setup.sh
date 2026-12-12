@@ -9,9 +9,7 @@ ln -sf `pwd`/shell/environment  ~/.zshenv
 ln -sf `pwd`/shell/zshrc        ~/.zshrc
 
 ln -sf `pwd`/tmux               ~/.config/
-
-ln -sf `pwd`/gitconfig          ~/.gitconfig
-ln -sf `pwd`/gitignore_global   ~/.gitignore_global
+ln -sf `pwd`/git                ~/.config/
 
 ln -sf `pwd`/vim                ~/.vim
 ln -sf ~/.vim/vimrc             ~/.vimrc
