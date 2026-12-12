@@ -4,8 +4,8 @@ rm -f ~/.oh-my-zsh
 rm -f ~/.zshenv
 rm -f ~/.zshrc
 
-rm -rf ~/.config/tmux
-rm -rf ~/.config/git
+rm -f ~/.config/tmux
+rm -f ~/.config/git
 
 rm -f ~/.vimrc
 rm -f ~/.vim
@@ -24,7 +24,7 @@ rm -f ~/.gnupg/gpg.conf
 rm -f ~/.gnupg/gpg-agent.conf
 
 rm -f ~/.config/sway/config
-rm -f ~/.config/i3status/config
+rm -f ~/.config/i3status
 rm -f ~/.config/terminal-colors.d
 rm -f ~/.config/alacritty
 
