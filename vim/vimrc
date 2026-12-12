@@ -1,8 +1,6 @@
-"runtime bundle/vim-pathogen/autoload/pathogen.vim
-"execute pathogen#infect()
-
+" Install with :PlugInstall
+" TODO: Use Plugin Release Tags
 call plug#begin('~/.local/share/vim/plugged')
-
 Plug 'preservim/nerdtree'
 Plug 'vim-airline/vim-airline'
 Plug 'vim-airline/vim-airline-themes'
@@ -61,7 +59,8 @@ autocmd BufEnter * if (winnr("$") == 1 && exists("b:NERDTreeType") && b:NERDTree
 autocmd bufenter * if (winnr("$") == 1 && exists("b:NERDTree")  && b:NERDTree.isTabTree()) | q | endif
 
 "Airline
-let g:airline_theme='dark'
+let g:airline_theme='bubblegum'
+let g:airline_powerline_fonts = 1
 
 "Solarized
 set background=dark
