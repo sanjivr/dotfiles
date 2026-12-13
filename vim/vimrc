@@ -1,10 +1,10 @@
 " Install with :PlugInstall
-" TODO: Use Plugin Release Tags
+" Other Commands :PlugUpdate, :PlugDiff, :PlugClean, :PlugStatus, :PlugUpgrade etc
 call plug#begin('~/.local/share/vim/plugged')
-Plug 'preservim/nerdtree'
-Plug 'vim-airline/vim-airline'
+Plug 'preservim/nerdtree', { 'tag': '7.1.3' }
+Plug 'vim-airline/vim-airline', { 'tag': 'v0.12' }
 Plug 'vim-airline/vim-airline-themes'
-Plug 'godlygeek/tabular'
+"Plug 'godlygeek/tabular'
 Plug 'altercation/vim-colors-solarized'
 call plug#end()
 
@@ -37,7 +37,6 @@ set autoindent
 
 set ff=unix
 "se nobomb
-"source ~/cscope_maps.vim
 "highlight Normal ctermfg=darkgrey  ctermbg=black
 
 au FileType ruby setl sw=2 sts=2
