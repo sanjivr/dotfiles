@@ -12,4 +12,5 @@ alias tmux='tmux -u'
 alias ls='eza'
 alias l='eza -l --sort=modified'
 alias la='eza -la  --sort=modified'
+alias lh='eza -d .*'
 
