@@ -2,8 +2,8 @@ os=$(uname | tr '[:upper:]' '[:lower:]')
 git submodule update --init
 
 ln -sf `pwd`/oh-my-zsh          ~/.oh-my-zsh
-ln -sf `pwd`/shell/aliases      ~/.oh-my-zsh/custom/aliases.zsh
-ln -sf `pwd`/shell/environment  ~/.zshenv
+ln -sf `pwd`/shell/aliases.zsh  ~/.oh-my-zsh/custom/aliases.zsh
+ln -sf `pwd`/shell/zshenv       ~/.zshenv
 ln -sf `pwd`/shell/zshrc        ~/.zshrc
 
 ln -sf `pwd`/tmux               ~/.config/
