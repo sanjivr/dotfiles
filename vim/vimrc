@@ -47,7 +47,7 @@ augroup END
 
 "FZF
 "set fzf as alias for FZF
-cnoreabbrev fzf FZF
+cnoreabbrev <expr> fzf getcmdtype() == ':' && getcmdline() ==# 'fzf' ? 'FZF' : 'fzf'
 
 "NERDTree
 "Open NERDTree on start
