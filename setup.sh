@@ -15,6 +15,7 @@ ln -sf `pwd`/sway               ~/.config/
 ln -sf `pwd`/i3status           ~/.config/
 ln -sf `pwd`/terminal-colors.d  ~/.config/
 ln -sf `pwd`/alacritty          ~/.config/
+ln -sf `pwd`/fastfetch          ~/.config/
 
 
 mkdir -p ~/bin

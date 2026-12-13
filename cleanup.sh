@@ -11,6 +11,7 @@ rm -f ~/.config/sway
 rm -f ~/.config/i3status
 rm -f ~/.config/terminal-colors.d
 rm -f ~/.config/alacritty
+rm -f ~/.config/fastfetch
 
 for i in `ls bin`;
 do
