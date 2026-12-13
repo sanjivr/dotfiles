@@ -11,8 +11,9 @@
     "display": {
         "separator": " 󰁔 ",
         "color": {
-            "keys": "blue",
-            "title": "cyan"
+            "keys": "yellow",
+            "title": "blue",
+            "output" : "cyan"
         },
         "key": {
             "width": 20
