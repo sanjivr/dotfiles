@@ -1,0 +1,4 @@
+enter_accept = false
+keymap_mode = "vim-normal"
+[tmux]
+enabled = true

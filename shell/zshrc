@@ -123,3 +123,9 @@ fi
 if (( $+commands[lesspipe] )); then
     eval "$(SHELL=/bin/sh lesspipe)"
 fi
+
+#atuin
+if (( $+commands[atuin] )); then
+    # Bind ctrl-r but not up arrow
+    eval "$(atuin init zsh --disable-up-arrow)"
+fi
