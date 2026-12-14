@@ -5,15 +5,19 @@
     "logo": {
         "padding": {
             "right": 3
+        },
+        "color": {
+            "1": "blue",
+            "2": "blue"
         }
     },
 
     "display": {
         "separator": " 󰁔 ",
         "color": {
-            "keys": "yellow",
-            "title": "blue",
-            "output" : "cyan"
+            "keys": "blue",
+            "title": "yellow",
+            "output" : "green"
         },
         "key": {
             "width": 20
