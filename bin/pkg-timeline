@@ -1,0 +1,53 @@
+# vim: set filetype=bash:
+
+#!/usr/bin/env bash
+# Output of pacman -Qqe sorted by original installation date
+set -euo pipefail
+
+declare -A explicit installed
+
+if [[ -n ${NO_COLOR:-} ]]; then
+    reset=''
+    dim=''
+    bold=''
+    cyan=''
+    yellow=''
+else
+    reset=$'\033[0m'
+    dim=$'\033[2m'
+    bold=$'\033[1m'
+    cyan=$'\033[36m'
+    yellow=$'\033[33m'
+fi
+
+while read -r pkg _; do
+    explicit["$pkg"]=1
+done < <(pacman -Qqe | sort)
+
+while IFS=$'\t' read -r date pkg; do
+    [[ ${explicit[$pkg]+yes} ]] || continue
+    [[ ${installed[$pkg]+yes} ]] && continue
+    installed["$pkg"]="$date"
+done < <(
+    {
+        for log in /var/log/pacman.log*; do
+            [[ -f "$log" ]] || continue
+            case "$log" in
+                *.gz) zcat -- "$log" ;;
+                *)    cat -- "$log" ;;
+            esac
+        done
+    } |
+    sed -nE 's/^\[([^]]+)\] \[ALPM\] installed ([^ ]+) \(.*/\1\t\2/p' |
+    sort -t $'\t' -k1,1
+)
+
+for pkg in "${!installed[@]}"; do
+    printf '%s|%s\n' "${installed[$pkg]}" "$pkg"
+done |
+sort |
+while IFS='|' read -r date pkg; do
+    printf '%s%-30s%s %s%s%s%s\n' \
+        "$dim$yellow" "$date" "$reset" \
+        "$bold" "$cyan" "$pkg" "$reset"
+done
