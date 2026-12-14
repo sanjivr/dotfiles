@@ -12,6 +12,7 @@ rm -f ~/.config/i3status
 rm -f ~/.config/terminal-colors.d
 rm -f ~/.config/alacritty
 rm -f ~/.config/fastfetch
+rm -f ~/.config/atuin
 
 for i in `ls bin`;
 do

@@ -16,7 +16,7 @@ ln -sf `pwd`/i3status           ~/.config/
 ln -sf `pwd`/terminal-colors.d  ~/.config/
 ln -sf `pwd`/alacritty          ~/.config/
 ln -sf `pwd`/fastfetch          ~/.config/
-
+ln -sf `pwd`/atuin/             ~/.config
 
 mkdir -p ~/bin
 for i in `ls bin`;
