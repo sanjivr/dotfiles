@@ -79,6 +79,7 @@ source $ZSH/oh-my-zsh.sh
 # use vi mode
 bindkey -v
 
+# fzf - switch to oh-my-zsh plugin
 if [[ -f /usr/share/fzf/key-bindings.zsh ]]
 then
     source /usr/share/fzf/key-bindings.zsh
@@ -99,12 +100,16 @@ setopt nocdablevars
 setopt interactivecomments
 unsetopt nomatch
 
-# Mac Terminal Notes
-#  Solarized - Uncheck "Use bold fonts"
-#  Solarized - Uncheck "Use bright colors for bold text"
-PROMPT='%{$fg_bold[red]%}➜%{ $fg_bold[green]%}%n%{$fg[cyan]%}@%{$fg_bold[green]%}%m %{$fg_bold[red]%}<$YROOT_NAME> %{$fg_bold[green]%}%p %{$fg[cyan]%}%~ %{$fg_bold[blue]%}$(git_prompt_info)%{$fg_bold[blue]%} %p
+#starship - switch to oh-my-zsh plugin
+if (( $+commands[starship] )); then
+    eval "$(starship init zsh)"
+else
+    # Mac Terminal Notes
+    #  Solarized - Uncheck "Use bold fonts"
+    #  Solarized - Uncheck "Use bright colors for bold text"
+    PROMPT='%{$fg_bold[red]%}➜%{ $fg_bold[green]%}%n%{$fg[cyan]%}@%{$fg_bold[green]%}%m %{$fg[cyan]%}%~ %{$fg_bold[blue]%}$(git_prompt_info)%{$fg_bold[blue]%}
 ➜%{$reset_color%} '
-
+fi
 #dedupe history
 setopt hist_expire_dups_first
 setopt hist_find_no_dups
@@ -114,7 +119,7 @@ setopt hist_save_no_dups
 
 #zprof
 
-#zoxide
+#zoxide - switch to oh-my-zsh plugin
 if (( $+commands[zoxide] )); then
     eval "$(zoxide init zsh)"
 fi
