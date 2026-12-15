@@ -8,4 +8,9 @@ PATH=$PATH:$HOME/.cargo/bin
 export PATH
 export ATUIN_HOME=$HOME/.local/share/atuin
 export ATUIN_CONFIG_DIR=$HOME/.config/atuin
-export STARSHIP_CONFIG=$HOME/.config/starship/starship.toml
+
+if [[ "$(tty)" == /dev/tty* ]]; then
+    export STARSHIP_CONFIG=$HOME/.config/starship/starship-tty.toml
+else
+    export STARSHIP_CONFIG=$HOME/.config/starship/starship.toml
+fi
