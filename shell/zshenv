@@ -2,16 +2,9 @@
 typeset -U path PATH
 path=(
     "$HOME/bin"
-    "$HOME/.cargo/bin"
+    "$HOME/.local/bin"
     $path
 )
-if [ -d /sbin ]
-then
-    path=(
-        /sbin
-        $path
-    )
-fi
 
 export ATUIN_HOME=$HOME/.local/share/atuin
 export ATUIN_CONFIG_DIR=$HOME/.config/atuin
