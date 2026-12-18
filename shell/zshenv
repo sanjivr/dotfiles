@@ -1,7 +1,6 @@
 #Global
 typeset -U path PATH
 path=(
-    "$HOME/bin"
     "$HOME/.local/bin"
     $path
 )

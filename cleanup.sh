@@ -17,7 +17,7 @@ rm -f ~/.config/starship
 
 for i in `ls bin`;
 do
-    rm ~/bin/$i
+    rm ~/.local/bin/$i
 done
 
 rm -f ~/.ssh/rc

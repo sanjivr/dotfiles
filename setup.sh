@@ -19,10 +19,10 @@ ln -sf `pwd`/fastfetch          ~/.config/
 ln -sf `pwd`/atuin              ~/.config/
 ln -sf `pwd`/starship           ~/.config/
 
-mkdir -p ~/bin
+mkdir -p ~/.local/bin
 for i in `ls bin`;
 do
-    ln -sf `pwd`/bin/$i ~/bin/
+    ln -sf `pwd`/bin/$i ~/.local/bin/
 done
 
 # ssh
