@@ -216,3 +216,7 @@ bar {
 input "type:touchpad" {
     tap enabled
 }
+
+# requires xorg-xwayland package
+# primarily for cryptomator
+xwayland enable
